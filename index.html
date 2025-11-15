@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Canine Viral Diseases – Interactive Infographic</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .toggle-header { cursor: pointer; display: flex; align-items: center; justify-content: space-between; padding: 1rem; border-radius: 0.75rem; box-shadow: 0 6px 18px rgba(15,23,42,0.06); border: 1px solid rgba(0,0,0,0.05); }
+        .content-box { margin-top: 1rem; background: white; border-radius: 0.75rem; box-shadow: 0 6px 18px rgba(15,23,42,0.06); border: 1px solid rgba(0,0,0,0.05); padding: 1.25rem; display: none; }
+        .icon-box { display: flex; align-items: center; justify-content: center; width: 3rem; height: 3rem; border-radius: 9999px; box-shadow: inset 0 -2px 6px rgba(0,0,0,0.04); }
+        .bullet { width: 0.5rem; height: 0.5rem; border-radius: 9999px; margin-right: 0.75rem; margin-top: 0.35rem; }
+        /* Smooth open/close */
+        .content-box.show { display: block; animation: fadeIn 220ms ease-out; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(-6px);} to { opacity: 1; transform: translateY(0);} }
+    </style>
+</head>
+<body class="bg-gray-100 min-h-screen p-6 md:p-12">
+
+    <header class="text-center mb-12">
+        <h1 class="text-4xl font-bold text-gray-800">Major Canine Viral Diseases – Interactive Infographic</h1>
+        <p class="mt-2 text-lg text-gray-600">Click any section to expand and view detailed information. Only one section remains open at a time.</p>
+    </header>
+
+    <main class="space-y-8 max-w-4xl mx-auto">
+
+        <!-- PARVO -->
+        <section id="section-parvo">
+            <div class="toggle-header" role="button" aria-expanded="false" onclick="toggleSection('parvo')" tabindex="0" onkeypress="if(event.key==='Enter' || event.key===' ') toggleSection('parvo')">
+                <div class="flex items-center space-x-4">
+                    <div class="icon-box" style="background:#FEE2E2;color:#991B1B">
+                        <!-- Dog Icon (stylized) -->
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-7 h-7">
+                            <path d="M12 2c-1.657 0-3 1.567-3 3.5S10.343 9 12 9s3-1.567 3-3.5S13.657 2 12 2zM6 10c-1.657 0-3 1.567-3 3.5S4.343 17 6 17s3-1.567 3-3.5S7.657 10 6 10zm12 0c-1.657 0-3 1.567-3 3.5S16.343 17 18 17s3-1.567 3-3.5S19.657 10 18 10z" />
+                        </svg>
+                    </div>
+                    <h2 class="text-2xl font-semibold" style="color:#7F1D1D">Canine Parvovirus‑2</h2>
+                </div>
+                <div class="text-sm font-medium" style="color:#B91C1C">Click to open</div>
+            </div>
+
+            <div id="parvo" class="content-box" aria-hidden="true">
+                <ul class="text-gray-700 space-y-3">
+                    <li class="flex items-start"><span class="bullet" style="background:#B91C1C"></span><div>Non‑enveloped ssDNA virus (Parvoviridae).</div></li>
+                    <li class="flex items-start"><span class="bullet" style="background:#B91C1C"></span><div>Fecal‑oral transmission; highly stable in the environment.</div></li>
+                    <li class="flex items-start"><span class="bullet" style="background:#B91C1C"></span><div>Targets rapidly dividing cells: intestinal crypt epithelium, bone marrow, and neonatal tissues.</div></li>
+                    <li class="flex items-start"><span class="bullet" style="background:#B91C1C"></span><div>Clinical: severe vomiting, bloody diarrhea, dehydration, fever; high mortality in unvaccinated pups.</div></li>
+                    <li class="flex items-start"><span class="bullet" style="background:#B91C1C"></span><div>Prevention: core vaccination series; environmental disinfection with 1% sodium hypochlorite.</div></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- HEPATITIS -->
+        <section id="section-hepatitis">
+            <div class="toggle-header" role="button" aria-expanded="false" onclick="toggleSection('hepatitis')" tabindex="0" onkeypress="if(event.key==='Enter' || event.key===' ') toggleSection('hepatitis')">
+                <div class="flex items-center space-x-4">
+                    <div class="icon-box" style="background:#DBEAFE;color:#1E3A8A">
+                        <!-- Dog Icon (stylized) -->
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-7 h-7">
+                            <path d="M12 2c-1.657 0-3 1.567-3 3.5S10.343 9 12 9s3-1.567 3-3.5S13.657 2 12 2zM6 10c-1.657 0-3 1.567-3 3.5S4.343 17 6 17s3-1.567 3-3.5S7.657 10 6 10zm12 0c-1.657 0-3 1.567-3 3.5S16.343 17 18 17s3-1.567 3-3.5S19.657 10 18 10z" />
+                        </svg>
+                    </div>
+                    <h2 class="text-2xl font-semibold" style="color:#1E3A8A">Infectious Canine Hepatitis</h2>
+                </div>
+                <div class="text-sm font-medium" style="color:#1E40AF">Click to open</div>
+            </div>
+
+            <div id="hepatitis" class="content-box" aria-hidden="true">
+                <ul class="text-gray-700 space-y-3">
+                    <li class="flex items-start"><span class="bullet" style="background:#1E40AF"></span><div>Caused by Canine Adenovirus‑1 (CAd1); systemic vasculitis due to endothelial infection.</div></li>
+                    <li class="flex items-start"><span class="bullet" style="background:#1E40AF"></span><div>Transmission via urine, feces, and saliva; virus may be shed for prolonged periods.</div></li>
+                    <li class="flex items-start"><span class="bullet" style="background:#1E40AF"></span><div>Clinical: jaundice, petechiae, vomiting, and in some recovered dogs immune‑complex corneal opacity (“Blue Eye”).</div></li>
+                    <li class="flex items-start"><span class="bullet" style="background:#1E40AF"></span><div>Prevention: CAV‑2 vaccine provides safe cross‑protection without the corneal complication.</div></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- DISTEMPER -->
+        <section id="section-distemper">
+            <div class="toggle-header" role="button" aria-expanded="false" onclick="toggleSection('distemper')" tabindex="0" onkeypress="if(event.key==='Enter' || event.key===' ') toggleSection('distemper')">
+                <div class="flex items-center space-x-4">
+                    <div class="icon-box" style="background:#FEF3C7;color:#92400E">
+                        <!-- Dog Icon (stylized) -->
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-7 h-7">
+                            <path d="M12 2c-1.657 0-3 1.567-3 3.5S10.343 9 12 9s3-1.567 3-3.5S13.657 2 12 2zM6 10c-1.657 0-3 1.567-3 3.5S4.343 17 6 17s3-1.567 3-3.5S7.657 10 6 10zm12 0c-1.657 0-3 1.567-3 3.5S16.343 17 18 17s3-1.567 3-3.5S19.657 10 18 10z" />
+                        </svg>
+                    </div>
+                    <h2 class="text-2xl font-semibold" style="color:#92400E">Canine Distemper</h2>
+                </div>
+                <div class="text-sm font-medium" style="color:#92400E">Click to open</div>
+            </div>
+
+            <div id="distemper" class="content-box" aria-hidden="true">
+                <ul class="text-gray-700 space-y-3">
+                    <li class="flex items-start"><span class="bullet" style="background:#92400E"></span><div>Paramyxovirus (Morbillivirus); enveloped single‑stranded RNA virus.</div></li>
+                    <li class="flex items-start"><span class="bullet" style="background:#92400E"></span><div>Transmitted by aerosolized droplets; shed in respiratory and other secretions.</div></li>
+                    <li class="flex items-start"><span class="bullet" style="background:#92400E"></span><div>Clinical: ocular/nasal discharge, cough, biphasic fever; ~30% may progress to neurological disease (seizures, tremors).</div></li>
+                    <li class="flex items-start"><span class="bullet" style="background:#92400E"></span><div>Notable: hyperkeratosis of footpads & nasal planum; profound immunosuppression via SLAM receptor tropism.</div></li>
+                    <li class="flex items-start"><span class="bullet" style="background:#92400E"></span><div>Prevention: early and consistent vaccination; monitor for neurologic sequelae.</div></li>
+                </ul>
+            </div>
+        </section>
+
+    </main>
+
+    <script>
+        // Toggle: open target, close others
+        function toggleSection(targetId) {
+            const sections = ['parvo','hepatitis','distemper'];
+            sections.forEach(id => {
+                const el = document.getElementById(id);
+                const header = document.querySelector(`#section-${id} .toggle-header`);
+                if (!el || !header) return;
+                if (id === targetId) {
+                    const willShow = !el.classList.contains('show');
+                    if (willShow) {
+                        el.classList.add('show');
+                        el.setAttribute('aria-hidden','false');
+                        header.setAttribute('aria-expanded','true');
+                    } else {
+                        el.classList.remove('show');
+                        el.setAttribute('aria-hidden','true');
+                        header.setAttribute('aria-expanded','false');
+                    }
+                } else {
+                    el.classList.remove('show');
+                    el.setAttribute('aria-hidden','true');
+                    header.setAttribute('aria-expanded','false');
+                }
+            });
+        }
+
+        // Initialize: keep all closed
+        document.addEventListener('DOMContentLoaded', () => {
+            ['parvo','hepatitis','distemper'].forEach(id => {
+                const el = document.getElementById(id);
+                if (el) el.classList.remove('show');
+            });
+        });
+    </script>
+
+</body>
+</html>
